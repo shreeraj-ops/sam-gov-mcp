@@ -58,3 +58,14 @@ node index.js
 - "Find small business IT solicitations (NAICS 541511) posted in the last 14 days."
 - "Which federal bids expire in the next 7 days?"
 - "Score this notice for our firm (NAICS 541512, SBA eligible, 5 days minimum)."
+
+## Quick Test Prompt
+
+```
+"Find small business IT solicitations (NAICS 541511) posted in the last 14 days and score fit for our firm."
+```
+
+## Hosted Version & Custom Setup
+
+Want a hosted HTTPS URL (zero Node.js install) or daily federal bid alerts tailored to your firm's NAICS codes?
+Email: pshreeraj8263@gmail.com (Hosted plans start at $29/mo | Custom setup from $200 one-time).
