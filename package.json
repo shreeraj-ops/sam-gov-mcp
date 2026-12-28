@@ -1,0 +1,17 @@
+{
+  "name": "sam-gov-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for searching US federal contract opportunities and RFPs on SAM.gov.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
